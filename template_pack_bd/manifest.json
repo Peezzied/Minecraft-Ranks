@@ -1,0 +1,30 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "§fMade by §e@Peezzied§f. §rDeveloped for MVP Network.",
+        "name": "§3§lMVP Ranks",
+        "uuid": "f18f7e51-f79c-4324-b41b-bf63f0b149e6",
+        "version": [
+            1,
+            0,
+            0
+        ],
+        "min_engine_version": [
+            1,
+            18,
+            3
+        ]
+    },
+    "modules": [
+        {
+            "description": "§fMade by §e@Peezzied§f. §rDeveloped for MVP Network.",
+            "type": "resources",
+            "uuid": "1e9c2554-a2c2-46bb-8284-5523049f593a",
+            "version": [
+                1,
+                0,
+                0
+            ]
+        }
+    ]
+}

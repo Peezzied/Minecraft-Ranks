@@ -1,0 +1,229 @@
+{
+    "providers": [
+        {
+            "chars": [
+                "ￔ"
+            ],
+            "file": "mvp_esc_logo/logo.png",
+            "ascent": 12,
+            "height": 100,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                "ꐟ"
+            ],
+            "file": "mvp_esc/esc.png",
+            "ascent": 128,
+            "height": 256,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                "㍿"
+            ],
+            "file": "mvptab/logo.png",
+            "ascent": 66,
+            "height": 106,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                "ﾳ"
+            ],
+            "file": "mvpscoreboard/logo.png",
+            "ascent": 45,
+            "height": 76,
+            "type": "bitmap"
+        },
+        {
+            "type": "space",
+            "advances": {
+                "": 1,
+                "": 2,
+                "": 4,
+                "": 8,
+                "": 16,
+                "": 32,
+                "": 64,
+                "": 128,
+                "": 256,
+                "": 512,
+                "": 1024,
+                "": -1,
+                "": -2,
+                "": -4,
+                "": -8,
+                "": -16,
+                "": -32,
+                "": -64,
+                "": -128,
+                "": -256,
+                "": -512,
+                "": -1024
+            }
+        },
+        {
+            "chars": [
+                ""
+            ],
+            "file": "beautiful_ranks/admin.png",
+            "ascent": 8,
+            "height": 8,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                ""
+            ],
+            "file": "beautiful_ranks/builder.png",
+            "ascent": 8,
+            "height": 8,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                ""
+            ],
+            "file": "beautiful_ranks/content_creator.png",
+            "ascent": 8,
+            "height": 8,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                ""
+            ],
+            "file": "beautiful_ranks/developer.png",
+            "ascent": 8,
+            "height": 8,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                ""
+            ],
+            "file": "beautiful_ranks/lite.png",
+            "ascent": 8,
+            "height": 8,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                ""
+            ],
+            "file": "beautiful_ranks/mod.png",
+            "ascent": 8,
+            "height": 8,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                ""
+            ],
+            "file": "beautiful_ranks/mvp.png",
+            "ascent": 8,
+            "height": 8,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                ""
+            ],
+            "file": "beautiful_ranks/mvp_max.png",
+            "ascent": 8,
+            "height": 8,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                ""
+            ],
+            "file": "beautiful_ranks/mvp_spv.png",
+            "ascent": 8,
+            "height": 8,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                ""
+            ],
+            "file": "beautiful_ranks/oic_admin.png",
+            "ascent": 8,
+            "height": 8,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                ""
+            ],
+            "file": "beautiful_ranks/oic_mod.png",
+            "ascent": 8,
+            "height": 8,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                ""
+            ],
+            "file": "beautiful_ranks/owner.png",
+            "ascent": 8,
+            "height": 8,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                ""
+            ],
+            "file": "beautiful_ranks/player.png",
+            "ascent": 8,
+            "height": 8,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                ""
+            ],
+            "file": "beautiful_ranks/staff.png",
+            "ascent": 8,
+            "height": 8,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                ""
+            ],
+            "file": "beautiful_ranks/tiktok.png",
+            "ascent": 8,
+            "height": 8,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                ""
+            ],
+            "file": "beautiful_ranks/twitch.png",
+            "ascent": 8,
+            "height": 8,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                ""
+            ],
+            "file": "beautiful_ranks/vip.png",
+            "ascent": 8,
+            "height": 8,
+            "type": "bitmap"
+        },
+        {
+            "chars": [
+                ""
+            ],
+            "file": "beautiful_ranks/ytb.png",
+            "ascent": 8,
+            "height": 8,
+            "type": "bitmap"
+        }
+    ]
+}
